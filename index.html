@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pictery</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Icon dari Font Awesome untuk fitur pencarian dan simpan -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body>
+    <!-- Header dengan Navigasi dan Pencarian -->
+    <header class="header">
+      <div class="logo">Pictery</div>
+      <div class="search-container">
+        <input type="text" id="search-input" placeholder="search image..." onkeyup="searchImages()" />
+        <button type="button"><i class="fas fa-search"></i></button>
+      </div>
+    </header>
+    <!-- Grid Gambar -->
+    <main class="image-grid" id="image-grid">
+      <!-- Kartu Gambar 1 -->
+      <div class="image-card" data-tags="blue, ribbon, cute, aesthetic">
+        <img src="img/blue ribbon.jpeg" alt="Blue Ribbon" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 2 -->
+      <div class="image-card" data-tags="collage, sea, wallpaper, aesthetic">
+        <img src="img/collage of sea pics.jpeg" alt="Collage of Sea Pictures" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 3 -->
+      <div class="image-card" data-tags="sea, wallpaper, aesthetic, quotes">
+        <img src="img/i love myself sea.jpeg" alt="Sea Wallpaper with Quotes" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 4 -->
+      <div class="image-card" data-tags="sea, scenery, aesthetic, full pic">
+        <img src="img/sea wallpaper.jpeg" alt="Scenery of the Sea" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 5 -->
+      <div class="image-card" data-tags="snoopy, cute, drawing, surfing">
+        <img src="img/surfing cute snoopy.jpeg" alt="Surfing Cute Snoopy" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</butaveton>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 6 -->
+      <div class="image-card" data-tags="red, pin, object, sharp">
+        <img src="img/red pin.jpeg" alt="Red Pin" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 7 -->
+      <div class="image-card" data-tags="red, toa, sketch, object">
+        <img src="img/red toa sketch.jpeg" alt="Red Toa" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 8 -->
+      <div class="image-card" data-tags="neito, monoma, fanart, wallpaper, mha">
+        <img src="img/neito monoma fanart.jpeg" alt="Neito Monoma Fanart" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 9 -->
+      <div class="image-card" data-tags="neito, monoma, half-body, fanart, mha, wallpaper">
+        <img src="img/neito monoma half body art.jpeg" alt="Neito Monoma Half Body Fanart" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 10 -->
+      <div class="image-card" data-tags="neito, monoma, fanart, mha, wallpaper">
+        <img src="img/neito monoma art.jpeg" alt="Neito Monoma Fanart" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 11 -->
+      <div class="image-card" data-tags="neito, monoma, close-up, fanart, mha, wallpaper">
+        <img src="img/neito monoma close up sketch.jpeg" alt="Neito Monoma Close-Up Fanart" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 12 -->
+      <div class="image-card" data-tags="neito, monoma, quirk, mha, wallpaper">
+        <img src="img/neito monoma quirk.jpeg" alt="Neito Monoma with his Quirk" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+        <!-- Kartu Gambar 13 -->
+      <div class="image-card" data-tags="neito, monoma, smirk, mha">
+        <img src="img/weird neito monoma.jpeg" alt="Neito monoma Smirk MHA" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 14 -->
+      <div class="image-card" data-tags="neito, monoma, black and white, comic">
+        <img src="img/neito monoma bw art.jpeg" alt="Neito Monoma Hero Costume " />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 15 -->
+      <div class="image-card" data-tags="neito, monoma, comic">
+        <img src="img/neito monoma comic.jpeg" alt="Neito Monoma Showing Off" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 16 -->
+      <div class="image-card" data-tags="neito, monoma, crying, comic, shedding tears">
+        <img src="img/crying neito monoma .jpeg" alt="Neito Monoma Shedding Tears" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 17 -->
+      <div class="image-card" data-tags="neito, monoma, black and white, horn">
+        <img src="img/neito monoma with horn.jpeg" alt="Neito Monoma with Horn" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 18 -->
+      <div class="image-card" data-tags="bang jeemin, jee min, izna">
+        <img src="img/bang jeemin ats sbs gayo daejeon.jpeg" alt="Bang Jee Min IZNA at Sbs Gayo Daejeon" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 19 -->
+      <div class="image-card" data-tags="bang jeemin, jee min, izna, aesthetic">
+        <img src="img/bang jeemin aesthetic.jpeg" alt="Bang Jee Min IZNA Aesthetic Instagram Update" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 20 -->
+      <div class="image-card" data-tags="tomioka mai, mai, izna">
+        <img src="img/tomioka mai izna ast mbc gayo daejejeon.jpeg" alt="Tomioka Mai IZNA at Mbc Gayo Daejejeon" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 21 -->
+      <div class="image-card" data-tags="lee jeno, jeno, scrapbook, wallpaper">
+        <img src="img/lee jeno scrapbook wallpaper.jpeg" alt="Lee Jeno Scrapbook Wallpaper" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+       <!-- Kartu Gambar 22 -->
+      <div class="image-card" data-tags="park jisung, jisung, scrapbook, wallpaper">
+        <img src="img/parkjisung scrapbook wallpaper.jpeg" alt="Park Jisung Scrapbook Wallpaper" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+       <!-- Kartu Gambar 23 -->
+      <div class="image-card" data-tags="park sunghoon, sunghoon, black and white ">
+        <img src="img/park sunghoon bw .jpeg" alt="Park Sunghoon Black and White Wallpaper" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 24 -->
+      <div class="image-card" data-tags="park sunghoon, sunghoon, black and white, collage, wallpaper ">
+        <img src="img/parksunghoon bw collage wallpaper.jpeg" alt="Park Sunghoon Black and White Collage Wallpaper" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 25 -->
+      <div class="image-card" data-tags="park sunghoon, sunghoon, black, mirror selfie, collage, wallpaper ">
+        <img src="img/park sung hoon mirror selfie collage wallpaper.jpeg" alt="Park Sunghoon Mirror Selfie Wallpaper" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 26 -->
+      <div class="image-card" data-tags="park sunghoon, sunghoon, icy blue, collage, wallpaper ">
+        <img src="img/park sunghoon blue collage wallpaper.jpeg" alt="Park Sunghoon Icy Blue Collage Wallpaper" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 27 -->
+      <div class="image-card" data-tags="park sunghoon, sunghoon, polaroid, wallpaper ">
+        <img src="img/parksunghoon wallpaper collage.jpeg" alt="Park Sunghoon Polaroid Wallpaper" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 28 -->
+      <div class="image-card" data-tags="shark, wide mouth, sharp teeth, sketch">
+        <img src="img/sketch of shark wide mouth.jpeg" alt="Wide Mouth Shark Sketch" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 29 -->
+      <div class="image-card" data-tags="silly penguin, penguin, meme">
+        <img src="img/silly penguin.jpeg" alt="Silly Penguin" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 30 -->
+      <div class="image-card" data-tags="lizard, dancing, slay, meme">
+        <img src="img/dancing slay lizard.jpeg" alt="Dancing Slay Lizard" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 31 -->
+      <div class="image-card" data-tags="thumbs up, yellow duck, duck, black glasses ,meme">
+        <img src="img/thumb up yellow duck.jpeg" alt="Thumbs Up Yellow Duck Meme" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 32 -->
+      <div class="image-card" data-tags="thumbs up, shaun the sheep, sheep, black glasses ,meme">
+        <img src="img/thumbs up shaun the sheep.jpeg" alt="Thumbs Up Shaun The Sheep Meme" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 33 -->
+      <div class="image-card" data-tags="peeking, turtle , black glasses ,meme">
+        <img src="img/peeking turtle.jpeg" alt="Peeking Turtle Meme" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 34 -->
+      <div class="image-card" data-tags="man, suit, presenting ,meme">
+        <img src="img/man in suit presenting something.jpeg" alt="Man in Suit Presenting Something Meme" />
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+    
+
+    <!-- Kartu Gambar 35-->
+      <div class="image-card" data-tags="green,hamster,meme"> <!-- data tags nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <img src="img/alien hamster.jpeg" alt="Alien hamster" /> <!-- img src nya dan alt nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 36 -->
+      <div class="image-card" data-tags="blue,barbie,meme"> <!-- data tags nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <img src="img/Barbie bibble.jpeg" alt="Barbie bibble with goofy face" /> <!-- img src nya dan alt nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+       <!-- Kartu Gambar 37-->
+      <div class="image-card" data-tags="night,genshin,light"> <!-- data tags nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <img src="img/genshin night.jpeg" alt="genshin night" /> <!-- img src nya dan alt nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+    
+      <!-- Kartu Gambar 38-->
+      <div class="image-card" data-tags="evening,cat,aesthetic"> <!-- data tags nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <img src="img/two cat (Evening).jpeg" alt="two cat in evening" /> <!-- img src nya dan alt nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 39-->
+      <div class="image-card" data-tags="afternoon,totoro,cute,"> <!-- data tags nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <img src="img/totoro in the afternoon.jpeg" alt="totoro" /> <!-- img src nya dan alt nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+
+      <!-- Kartu Gambar 40-->
+      <div class="image-card" data-tags="aesthetic,painting"> <!-- data tags nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <img src="img/blue painting.jpeg" alt="blue painting" /> <!-- img src nya dan alt nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+           </div>
+      </div>
+    
+      <!-- Kartu Gambar 41-->
+      <div class="image-card" data-tags="mad,red, meme"> <!-- data tags nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <img src="img/anger.jpeg" alt="red meme" /> <!-- img src nya dan alt nya di ganti ya isinya (tanda petik jangan sampai hilang, pastikan tulisannya warna oren) -->
+        <div class="card-overlay">
+          <button class="save-btn" onclick="saveImage(this)"><i class="fas fa-bookmark"></i>Save</button>
+        </div>
+          <div class="like-box">
+          <button class="like-btn">❤️</button>
+          <span class="like-count">0</span>
+          </div>
+      </div>
+    </main>
+      
+     <!-- Toggle Button -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode" onclick="toggleDarkMode()">
+        <span id="toggle-icon">☀️</span>
+        </button>
+
+       <script>
+      // Fitur Pencarian
+      function searchImages() {
+        const input = document.getElementById("search-input").value.toLowerCase();
+        const cards = document.querySelectorAll(".image-card");
+
+        cards.forEach((card) => {
+          const tags = card.dataset.tags.toLowerCase();
+          if (tags.includes(input) || input === "") {
+            card.style.display = "block";
+          } else {
+            card.style.display = "none";
+          }
+        });
+      }
+
+      // Fitur Simpan (Simulasi - bisa dikembangkan dengan localStorage atau backend)
+      function saveImage(btn) {
+        const card = btn.closest(".image-card");
+        const imgAlt = card.querySelector("img").alt;
+
+        // Simulasi penyimpanan - bisa disesuaikan untuk menyimpan ke database atau folder
+        alert(`Gambar "${imgAlt}" berhasil disimpan!`);
+        btn.innerHTML = '<i class="fas fa-bookmark-check"></i> Tersimpan';
+        btn.classList.add("saved");
+      }
+
+      // Dark Mode Button
+      function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+
+      // Ganti simbol matahari/bulan
+      const icon = document.getElementById("toggle-icon");
+      if (document.body.classList.contains("dark-mode")) {
+        icon.textContent = "🌙"; // Ganti jadi bulan
+      } else {
+        icon.textContent = "☀️"; // Ganti jadi matahari
+      }
+    }
+
+      // Like Button
+      document.addEventListener('click', function(e) {
+      if (e.target.classList.contains('like-btn')) {
+        const count = e.target.nextElementSibling;
+        count.textContent = parseInt(count.textContent) + 1;
+      }
+
+      if (e.target.classList.contains('save-btn')) {
+        e.target.textContent = 'Saved ✔';
+        e.target.style.background = '#666';
+      }
+    });
+    </script>
+  </body>
+</html>
